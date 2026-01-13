@@ -1,4 +1,4 @@
- import { useEffect, useState } from "react"
+ import { useEffect, useState, type JSX } from "react"
 import "./App.css"
 
 type Product = {
@@ -14,7 +14,7 @@ const PRODUCT: Product = {
 const RESERVE_TIME = 120
 const MAX_RESERVE = 1
 
-export default function App(): JSX.Element {
+export default function App():JSX.Element {
   const [totalStock, setTotalStock] = useState<number>(5)
   const [cart, setCart] = useState<Product[]>([])
   const [timer, setTimer] = useState<number | null>(null)

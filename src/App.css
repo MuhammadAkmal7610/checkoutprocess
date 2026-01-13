@@ -1,0 +1,166 @@
+ 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: #ffffff;
+}
+
+ 
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eff3f3;
+}
+.page-layout{
+  margin-top: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+.outer-card-wrapper {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.main-card-wrapper {
+  width: 100%;
+  min-width: 620px;
+  max-width: 740px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card-wrapper {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+}
+
+ 
+.header-pills {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   
+  margin-bottom: 16px;
+}
+ 
+.pill-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.pill {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+}
+
+.pill-danger {
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+}
+
+/* =====================
+   Card
+===================== */
+.card {
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+ 
+.image-box {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #eef6ff, #f5f3ff);
+}
+
+.headphone-icon {
+  font-size: 48px;
+}
+
+ 
+.product-title {
+  margin: 16px 0 4px;
+}
+
+.price {
+  margin-bottom: 16px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+/* =====================
+   Stock Info
+===================== */
+.stock-box {
+  margin-bottom: 16px;
+  padding: 12px;
+  font-size: 14px;
+  background: #f9fafb;
+  border-radius: 10px;
+}
+
+.stock-box div {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+}
+
+.success {
+  color: #16a34a;
+}
+
+.danger {
+  color: #ef4444;
+}
+ 
+.alert {
+  margin-bottom: 16px;
+  padding: 12px;
+  font-size: 13px;
+  color: #dc2626;
+  background: #fff1f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+}
+
+ 
+.reserve-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(180deg, #0f172a, #020617);
+}
+
+ 
+.how-it-works {
+  margin-top: 16px;
+  padding: 16px;
+  font-size: 13px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
